@@ -7,6 +7,7 @@
 #include "ops/ld.h"
 #include "ops/misc.h"
 #include "ops/pfx.h"
+#include "string.h"
 
 void cpu_init(CPU *cpu) {
   cpu->a = 0x01;
@@ -22,18 +23,23 @@ void cpu_init(CPU *cpu) {
   cpu->halt_bug = 0;
   cpu->running = 1;
   cpu->ime = 0;
+  cpu->stopped = 0;
+  cpu->halted = 0;
+  cpu->opcode = 0;
 }
 
 void cpu_set_flag(CPU *cpu, Flags flag, bool val) {
   cpu->f = (cpu->f & ~(1 << flag)) | (val << flag);
 }
+
 uint8_t cpu_get_flag(CPU *cpu, Flags flag) { return (cpu->f >> flag) & 1; }
+
 uint8_t cpu_get_imm8(CPU *cpu, Bus *bus) { return bus_read8(bus, cpu->pc++); }
+
 uint16_t cpu_get_imm16(CPU *cpu, Bus *bus) {
   uint8_t low_byte = bus_read8(bus, cpu->pc++);
   uint8_t high_byte = bus_read8(bus, cpu->pc++);
   uint16_t data = (uint16_t)(low_byte) | (uint16_t)(high_byte << 8);
-  // printf("Imm16: 0x%X\n", data);
   return data;
 }
 
@@ -41,11 +47,9 @@ uint8_t cpu_step(CPU *cpu, Bus *bus) {
 
   if (cpu->enable_intrpt == 1) {
     cpu->enable_intrpt++;
-    // printf("Waiting to enable.\n");
   } else if (cpu->enable_intrpt == 2) {
     cpu->enable_intrpt = 0;
     cpu->ime = 1;
-    // printf("IME Enabled.\n");
   }
 
   if (cpu->stopped) {
@@ -57,21 +61,18 @@ uint8_t cpu_step(CPU *cpu, Bus *bus) {
   }
 
   if (cpu->halted) {
+    // printf("CPU HALTED");
     return 1;
   }
 
-  uint8_t opcode;
   if (cpu->halt_bug) {
-    opcode = bus_read8(bus, cpu->pc);
+    cpu->opcode = bus_read8(bus, cpu->pc);
     cpu->halt_bug = 0;
   } else {
-    opcode = bus_read8(bus, cpu->pc++);
+    cpu->opcode = bus_read8(bus, cpu->pc++);
   }
 
-  // printf("Opcode: 0x%02X\n", opcode);
-  // printf("Servicing Opcode: 0x%02X at PC: 0x%04X\n", opcode, cpu->pc - 1);
-
-  switch (opcode) {
+  switch (cpu->opcode) {
   case 0x00:
     return 1;
   case 0x01:
@@ -563,7 +564,7 @@ uint8_t cpu_step(CPU *cpu, Bus *bus) {
   case 0xFF:
     return op_rst_vec(cpu, bus, 0x38);
   default:
-    printf("Invalid Opcode: %X", opcode);
+    printf("Invalid Opcode: %X", cpu->opcode);
     exit(EXIT_FAILURE);
   }
 }

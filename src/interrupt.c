@@ -26,6 +26,7 @@ uint8_t interrupt_poll(CPU *cpu, Bus *bus) {
   if (!cpu->ime) {
     if (bus_read8(bus, MEM_IF) & bus_read8(bus, MEM_IE)) {
       cpu->halted = 0;
+      // printf("REMOVE HALT (INTERRUPT REQUEST FOUND, IME DISABLED\n");
     }
     return 0; // TODO: change m cycles later.
   }
@@ -34,9 +35,9 @@ uint8_t interrupt_poll(CPU *cpu, Bus *bus) {
 
   cpu->ime = 0;
   cpu->sp--;
-  bus_write(bus, cpu->sp, cpu->pc);
-  cpu->sp--;
   bus_write(bus, cpu->sp, cpu->pc >> 8);
+  cpu->sp--;
+  bus_write(bus, cpu->sp, cpu->pc & 0xFF);
 
   cpu->halted = 0;
 
@@ -49,6 +50,7 @@ uint8_t interrupt_poll(CPU *cpu, Bus *bus) {
   } else if (interrupt_poll_req(bus, IRQ_TIMER)) {
     interrupt_set_req(bus, IRQ_TIMER, 0);
     cpu->pc = 0x0050;
+    // printf("TIMER INTERRUPT HANDLED\n");
   } else if (interrupt_poll_req(bus, IRQ_SERIAL)) {
     interrupt_set_req(bus, IRQ_SERIAL, 0);
     cpu->pc = 0x0058;

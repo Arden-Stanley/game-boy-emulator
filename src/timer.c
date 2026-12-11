@@ -36,6 +36,7 @@ void timer_write(Timer *timer, TimerReg reg, uint8_t data) {
 }
 
 uint8_t timer_read(Timer *timer, TimerReg reg) {
+
   switch (reg) {
   case (DIV):
     return timer->div;

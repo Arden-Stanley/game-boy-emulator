@@ -225,30 +225,6 @@ src/interrupt.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/interrupt.c.s
 .PHONY : src/interrupt.c.s
 
-src/logger.o: src/logger.c.o
-.PHONY : src/logger.o
-
-# target to build an object file
-src/logger.c.o:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/logger.c.o
-.PHONY : src/logger.c.o
-
-src/logger.i: src/logger.c.i
-.PHONY : src/logger.i
-
-# target to preprocess a source file
-src/logger.c.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/logger.c.i
-.PHONY : src/logger.c.i
-
-src/logger.s: src/logger.c.s
-.PHONY : src/logger.s
-
-# target to generate assembly for a file
-src/logger.c.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/logger.c.s
-.PHONY : src/logger.c.s
-
 src/main.o: src/main.c.o
 .PHONY : src/main.o
 
@@ -486,9 +462,6 @@ help:
 	@echo "... src/interrupt.o"
 	@echo "... src/interrupt.i"
 	@echo "... src/interrupt.s"
-	@echo "... src/logger.o"
-	@echo "... src/logger.i"
-	@echo "... src/logger.s"
 	@echo "... src/main.o"
 	@echo "... src/main.i"
 	@echo "... src/main.s"

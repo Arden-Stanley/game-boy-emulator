@@ -43,6 +43,7 @@ typedef struct {
   bool stopped;
   bool halt_bug;
   bool running;
+  uint8_t opcode;
 } CPU;
 
 typedef enum { FLAG_Z = 7, FLAG_N = 6, FLAG_H = 5, FLAG_C = 4 } Flags;

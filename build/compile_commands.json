@@ -37,12 +37,6 @@
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/logger.c.o -c /home/arden/Projects/game-boy-emulator/src/logger.c",
-  "file": "/home/arden/Projects/game-boy-emulator/src/logger.c",
-  "output": "CMakeFiles/gb-emulator.dir/src/logger.c.o"
-},
-{
-  "directory": "/home/arden/Projects/game-boy-emulator/build",
   "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/ld.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/ld.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/ld.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/ld.c.o"

@@ -1,10 +1,14 @@
 #include "bus.h"
+#include "timer.h"
 
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-void bus_init(Bus *bus) { memset(bus, 0, sizeof(Bus)); }
+void bus_init(Bus *bus, Timer *timer) {
+  memset(bus, 0, sizeof(Bus));
+  bus->timer = timer;
+}
 
 uint8_t bus_read8(Bus *bus, uint16_t addr) {
   if (addr < 0x8000) {
@@ -52,8 +56,21 @@ void bus_write(Bus *bus, uint16_t addr, uint8_t data) {
     bus->oam[addr - 0xFE00] = data;
   } else if (addr < 0xFF00) {
   } else if (addr < 0xFF80) {
-    if (addr == 0xFF04) {
-      bus->io[0x0004] = 0x00;
+    switch (addr) {
+    case MEM_DIV:
+      bus->timer->div = 0x00;
+      break;
+    case MEM_TIMA:
+      bus->timer->tima = data;
+      break;
+    case MEM_TMA:
+      bus->timer->tma = data;
+      break;
+    case MEM_TAC:
+      bus->timer->tac = data;
+      break;
+    default:
+      break;
     }
     bus->io[addr - 0xFF00] = data;
   } else if (addr < 0xFFFF) {
@@ -61,7 +78,7 @@ void bus_write(Bus *bus, uint16_t addr, uint8_t data) {
   } else if (addr == MEM_IE) {
     bus->ie = data;
   } else {
-    printf("Memory Address Out of Bounds: %X", addr);
+    printf("Memory Address Out of Bounds: %04X", addr);
   }
 }
 

@@ -3,6 +3,8 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: \
  /usr/include/stdc-predef.h \
  /home/arden/Projects/game-boy-emulator/src/cpu.h \
  /home/arden/Projects/game-boy-emulator/src/bus.h \
+ /home/arden/Projects/game-boy-emulator/src/timer.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
  /usr/include/stdint.h /usr/include/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -12,9 +14,7 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: \
  /usr/include/bits/types.h /usr/include/bits/typesizes.h \
  /usr/include/bits/time64.h /usr/include/bits/wchar.h \
  /usr/include/bits/stdint-intn.h /usr/include/bits/stdint-uintn.h \
- /usr/include/bits/stdint-least.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
- /usr/include/stdio.h \
+ /usr/include/bits/stdint-least.h /usr/include/stdio.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
  /usr/include/bits/types/__fpos_t.h /usr/include/bits/types/__mbstate_t.h \
@@ -48,4 +48,6 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: \
  /home/arden/Projects/game-boy-emulator/src/ops/ld.h \
  /home/arden/Projects/game-boy-emulator/src/ops/misc.h \
  /home/arden/Projects/game-boy-emulator/src/ops/pfx.h \
- /home/arden/Projects/game-boy-emulator/src/ops/bit.h
+ /home/arden/Projects/game-boy-emulator/src/ops/bit.h \
+ /usr/include/string.h /usr/include/bits/types/locale_t.h \
+ /usr/include/bits/types/__locale_t.h /usr/include/strings.h

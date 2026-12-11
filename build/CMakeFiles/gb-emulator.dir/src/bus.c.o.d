@@ -2,6 +2,8 @@ CMakeFiles/gb-emulator.dir/src/bus.c.o: \
  /home/arden/Projects/game-boy-emulator/src/bus.c \
  /usr/include/stdc-predef.h \
  /home/arden/Projects/game-boy-emulator/src/bus.h \
+ /home/arden/Projects/game-boy-emulator/src/timer.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
  /usr/include/stdint.h /usr/include/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \

@@ -3,6 +3,7 @@
 
 CMakeFiles/gb-emulator.dir/src/bus.c.o: /home/arden/Projects/game-boy-emulator/src/bus.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -65,6 +66,7 @@ CMakeFiles/gb-emulator.dir/src/bus.c.o: /home/arden/Projects/game-boy-emulator/s
   /usr/include/sys/select.h \
   /usr/include/sys/types.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
 
@@ -81,6 +83,7 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: /home/arden/Projects/game-boy-emulator/s
   /home/arden/Projects/game-boy-emulator/src/ops/ld.h \
   /home/arden/Projects/game-boy-emulator/src/ops/misc.h \
   /home/arden/Projects/game-boy-emulator/src/ops/pfx.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -108,11 +111,13 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: /home/arden/Projects/game-boy-emulator/s
   /usr/include/bits/types/__FILE.h \
   /usr/include/bits/types/__fpos64_t.h \
   /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
   /usr/include/bits/types/__mbstate_t.h \
   /usr/include/bits/types/__sigset_t.h \
   /usr/include/bits/types/clock_t.h \
   /usr/include/bits/types/clockid_t.h \
   /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/locale_t.h \
   /usr/include/bits/types/once_flag.h \
   /usr/include/bits/types/sigset_t.h \
   /usr/include/bits/types/struct_FILE.h \
@@ -135,6 +140,8 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: /home/arden/Projects/game-boy-emulator/s
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
   /usr/include/sys/cdefs.h \
   /usr/include/sys/select.h \
   /usr/include/sys/types.h \
@@ -215,6 +222,7 @@ CMakeFiles/gb-emulator.dir/src/interrupt.c.o: /home/arden/Projects/game-boy-emul
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
   /home/arden/Projects/game-boy-emulator/src/interrupt.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -347,6 +355,7 @@ CMakeFiles/gb-emulator.dir/src/main.c.o: /home/arden/Projects/game-boy-emulator/
 CMakeFiles/gb-emulator.dir/src/ops/alu.c.o: /home/arden/Projects/game-boy-emulator/src/ops/alu.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/alu.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -413,6 +422,7 @@ CMakeFiles/gb-emulator.dir/src/ops/alu.c.o: /home/arden/Projects/game-boy-emulat
 CMakeFiles/gb-emulator.dir/src/ops/bit.c.o: /home/arden/Projects/game-boy-emulator/src/ops/bit.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/bit.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -479,6 +489,7 @@ CMakeFiles/gb-emulator.dir/src/ops/bit.c.o: /home/arden/Projects/game-boy-emulat
 CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o: /home/arden/Projects/game-boy-emulator/src/ops/ctrl.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/ctrl.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -545,6 +556,7 @@ CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o: /home/arden/Projects/game-boy-emula
 CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o: /home/arden/Projects/game-boy-emulator/src/ops/itrpt.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/itrpt.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -611,6 +623,7 @@ CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o: /home/arden/Projects/game-boy-emul
 CMakeFiles/gb-emulator.dir/src/ops/ld.c.o: /home/arden/Projects/game-boy-emulator/src/ops/ld.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/ld.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -677,6 +690,7 @@ CMakeFiles/gb-emulator.dir/src/ops/ld.c.o: /home/arden/Projects/game-boy-emulato
 CMakeFiles/gb-emulator.dir/src/ops/misc.c.o: /home/arden/Projects/game-boy-emulator/src/ops/misc.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/misc.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
@@ -743,6 +757,7 @@ CMakeFiles/gb-emulator.dir/src/ops/misc.c.o: /home/arden/Projects/game-boy-emula
 CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o: /home/arden/Projects/game-boy-emulator/src/ops/pfx.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
   /home/arden/Projects/game-boy-emulator/src/ops/bit.h \
   /home/arden/Projects/game-boy-emulator/src/ops/pfx.h \
   /usr/include/alloca.h \
@@ -933,8 +948,6 @@ CMakeFiles/gb-emulator.dir/src/main.c.o:
 
 /home/arden/Projects/game-boy-emulator/src/gameboy.c:
 
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h:
-
 /home/arden/Projects/game-boy-emulator/src/ops/pfx.h:
 
 /home/arden/Projects/game-boy-emulator/src/ops/misc.h:
@@ -946,6 +959,8 @@ CMakeFiles/gb-emulator.dir/src/main.c.o:
 /home/arden/Projects/game-boy-emulator/src/cpu.c:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h:
 
 CMakeFiles/gb-emulator.dir/src/bus.c.o:
 
@@ -960,6 +975,12 @@ CMakeFiles/gb-emulator.dir/src/bus.c.o:
 /usr/include/strings.h:
 
 /usr/include/bits/types/FILE.h:
+
+CMakeFiles/gb-emulator.dir/src/cpu.c.o:
+
+/usr/include/string.h:
+
+/usr/include/bits/time64.h:
 
 /usr/include/bits/byteswap.h:
 
@@ -1005,6 +1026,16 @@ CMakeFiles/gb-emulator.dir/src/gameboy.c.o:
 
 /home/arden/Projects/game-boy-emulator/src/bus.h:
 
+/home/arden/Projects/game-boy-emulator/src/ops/alu.c:
+
+/usr/include/bits/pthreadtypes.h:
+
+/usr/include/bits/types/once_flag.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/ld.h:
+
+/usr/include/bits/floatn.h:
+
 /home/arden/Projects/game-boy-emulator/src/ops/ctrl.h:
 
 /usr/include/bits/libc-header-start.h:
@@ -1039,25 +1070,15 @@ CMakeFiles/gb-emulator.dir/src/ops/alu.c.o:
 
 /usr/include/bits/long-double.h:
 
+/usr/include/stdc-predef.h:
+
+/usr/include/bits/pthreadtypes-arch.h:
+
 /usr/include/bits/types/__fpos_t.h:
 
 /home/arden/Projects/game-boy-emulator/src/ops/ctrl.c:
 
 /usr/include/bits/wordsize.h:
-
-/usr/include/stdc-predef.h:
-
-/usr/include/bits/pthreadtypes-arch.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/ld.h:
-
-/usr/include/bits/floatn.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/alu.c:
-
-/usr/include/bits/pthreadtypes.h:
-
-/usr/include/bits/types/once_flag.h:
 
 /home/arden/Projects/game-boy-emulator/src/ops/alu.h:
 
@@ -1078,12 +1099,6 @@ CMakeFiles/gb-emulator.dir/src/ops/alu.c.o:
 /usr/include/bits/uintn-identity.h:
 
 /usr/include/bits/typesizes.h:
-
-CMakeFiles/gb-emulator.dir/src/cpu.c.o:
-
-/usr/include/bits/time64.h:
-
-/usr/include/string.h:
 
 /usr/include/bits/types/locale_t.h:
 

@@ -3,6 +3,8 @@ CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o: \
  /usr/include/stdc-predef.h \
  /home/arden/Projects/game-boy-emulator/src/ops/pfx.h \
  /home/arden/Projects/game-boy-emulator/src/ops/../bus.h \
+ /home/arden/Projects/game-boy-emulator/src/ops/../timer.h \
+ /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
  /usr/include/stdint.h /usr/include/bits/libc-header-start.h \
  /usr/include/features.h /usr/include/features-time64.h \
@@ -15,7 +17,6 @@ CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o: \
  /usr/include/bits/stdint-least.h \
  /home/arden/Projects/game-boy-emulator/src/ops/../cpu.h \
  /home/arden/Projects/game-boy-emulator/src/ops/../bus.h \
- /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
  /usr/include/stdio.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
