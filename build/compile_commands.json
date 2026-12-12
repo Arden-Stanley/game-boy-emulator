@@ -1,79 +1,91 @@
 [
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/main.c.o -c /home/arden/Projects/game-boy-emulator/src/main.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/main.c.o -c /home/arden/Projects/game-boy-emulator/src/main.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/main.c",
   "output": "CMakeFiles/gb-emulator.dir/src/main.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/gameboy.c.o -c /home/arden/Projects/game-boy-emulator/src/gameboy.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/gameboy.c.o -c /home/arden/Projects/game-boy-emulator/src/gameboy.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/gameboy.c",
   "output": "CMakeFiles/gb-emulator.dir/src/gameboy.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/bus.c.o -c /home/arden/Projects/game-boy-emulator/src/bus.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/bus.c.o -c /home/arden/Projects/game-boy-emulator/src/bus.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/bus.c",
   "output": "CMakeFiles/gb-emulator.dir/src/bus.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/cpu.c.o -c /home/arden/Projects/game-boy-emulator/src/cpu.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/cpu.c.o -c /home/arden/Projects/game-boy-emulator/src/cpu.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/cpu.c",
   "output": "CMakeFiles/gb-emulator.dir/src/cpu.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/interrupt.c.o -c /home/arden/Projects/game-boy-emulator/src/interrupt.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/interrupt.c.o -c /home/arden/Projects/game-boy-emulator/src/interrupt.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/interrupt.c",
   "output": "CMakeFiles/gb-emulator.dir/src/interrupt.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/timer.c.o -c /home/arden/Projects/game-boy-emulator/src/timer.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/timer.c.o -c /home/arden/Projects/game-boy-emulator/src/timer.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/timer.c",
   "output": "CMakeFiles/gb-emulator.dir/src/timer.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/ld.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/ld.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/desktop_window.c.o -c /home/arden/Projects/game-boy-emulator/src/desktop_window.c",
+  "file": "/home/arden/Projects/game-boy-emulator/src/desktop_window.c",
+  "output": "CMakeFiles/gb-emulator.dir/src/desktop_window.c.o"
+},
+{
+  "directory": "/home/arden/Projects/game-boy-emulator/build",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/desktop_events.c.o -c /home/arden/Projects/game-boy-emulator/src/desktop_events.c",
+  "file": "/home/arden/Projects/game-boy-emulator/src/desktop_events.c",
+  "output": "CMakeFiles/gb-emulator.dir/src/desktop_events.c.o"
+},
+{
+  "directory": "/home/arden/Projects/game-boy-emulator/build",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/ld.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/ld.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/ld.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/ld.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/alu.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/alu.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/alu.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/alu.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/alu.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/alu.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/bit.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/bit.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/bit.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/bit.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/bit.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/bit.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/pfx.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/pfx.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/pfx.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/misc.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/misc.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/misc.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/misc.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/misc.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/misc.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/ctrl.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/ctrl.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/ctrl.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o"
 },
 {
   "directory": "/home/arden/Projects/game-boy-emulator/build",
-  "command": "/usr/bin/cc    -o CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/itrpt.c",
+  "command": "/usr/bin/cc  -isystem /usr/include/SDL2  -o CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o -c /home/arden/Projects/game-boy-emulator/src/ops/itrpt.c",
   "file": "/home/arden/Projects/game-boy-emulator/src/ops/itrpt.c",
   "output": "CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o"
 }

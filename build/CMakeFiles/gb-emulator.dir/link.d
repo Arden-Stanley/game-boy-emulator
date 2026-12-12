@@ -8,6 +8,8 @@ gb-emulator: \
   CMakeFiles/gb-emulator.dir/src/cpu.c.o \
   CMakeFiles/gb-emulator.dir/src/interrupt.c.o \
   CMakeFiles/gb-emulator.dir/src/timer.c.o \
+  CMakeFiles/gb-emulator.dir/src/desktop_window.c.o \
+  CMakeFiles/gb-emulator.dir/src/desktop_events.c.o \
   CMakeFiles/gb-emulator.dir/src/ops/ld.c.o \
   CMakeFiles/gb-emulator.dir/src/ops/alu.c.o \
   CMakeFiles/gb-emulator.dir/src/ops/bit.c.o \
@@ -15,6 +17,7 @@ gb-emulator: \
   CMakeFiles/gb-emulator.dir/src/ops/misc.c.o \
   CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o \
   CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o \
+  /usr/lib/libSDL2-2.0.so.0.3200.72 \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
@@ -65,6 +68,10 @@ CMakeFiles/gb-emulator.dir/src/interrupt.c.o:
 
 CMakeFiles/gb-emulator.dir/src/timer.c.o:
 
+CMakeFiles/gb-emulator.dir/src/desktop_window.c.o:
+
+CMakeFiles/gb-emulator.dir/src/desktop_events.c.o:
+
 CMakeFiles/gb-emulator.dir/src/ops/ld.c.o:
 
 CMakeFiles/gb-emulator.dir/src/ops/alu.c.o:
@@ -78,6 +85,8 @@ CMakeFiles/gb-emulator.dir/src/ops/misc.c.o:
 CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o:
 
 CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o:
+
+/usr/lib/libSDL2-2.0.so.0.3200.72:
 
 /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
 

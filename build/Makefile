@@ -177,6 +177,54 @@ src/cpu.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/cpu.c.s
 .PHONY : src/cpu.c.s
 
+src/desktop_events.o: src/desktop_events.c.o
+.PHONY : src/desktop_events.o
+
+# target to build an object file
+src/desktop_events.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_events.c.o
+.PHONY : src/desktop_events.c.o
+
+src/desktop_events.i: src/desktop_events.c.i
+.PHONY : src/desktop_events.i
+
+# target to preprocess a source file
+src/desktop_events.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_events.c.i
+.PHONY : src/desktop_events.c.i
+
+src/desktop_events.s: src/desktop_events.c.s
+.PHONY : src/desktop_events.s
+
+# target to generate assembly for a file
+src/desktop_events.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_events.c.s
+.PHONY : src/desktop_events.c.s
+
+src/desktop_window.o: src/desktop_window.c.o
+.PHONY : src/desktop_window.o
+
+# target to build an object file
+src/desktop_window.c.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_window.c.o
+.PHONY : src/desktop_window.c.o
+
+src/desktop_window.i: src/desktop_window.c.i
+.PHONY : src/desktop_window.i
+
+# target to preprocess a source file
+src/desktop_window.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_window.c.i
+.PHONY : src/desktop_window.c.i
+
+src/desktop_window.s: src/desktop_window.c.s
+.PHONY : src/desktop_window.s
+
+# target to generate assembly for a file
+src/desktop_window.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/gb-emulator.dir/build.make CMakeFiles/gb-emulator.dir/src/desktop_window.c.s
+.PHONY : src/desktop_window.c.s
+
 src/gameboy.o: src/gameboy.c.o
 .PHONY : src/gameboy.o
 
@@ -456,6 +504,12 @@ help:
 	@echo "... src/cpu.o"
 	@echo "... src/cpu.i"
 	@echo "... src/cpu.s"
+	@echo "... src/desktop_events.o"
+	@echo "... src/desktop_events.i"
+	@echo "... src/desktop_events.s"
+	@echo "... src/desktop_window.o"
+	@echo "... src/desktop_window.i"
+	@echo "... src/desktop_window.s"
 	@echo "... src/gameboy.o"
 	@echo "... src/gameboy.i"
 	@echo "... src/gameboy.s"

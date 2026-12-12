@@ -150,12 +150,59 @@ CMakeFiles/gb-emulator.dir/src/cpu.c.o: /home/arden/Projects/game-boy-emulator/s
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
 
-CMakeFiles/gb-emulator.dir/src/gameboy.c.o: /home/arden/Projects/game-boy-emulator/src/gameboy.c \
-  /home/arden/Projects/game-boy-emulator/src/bus.h \
-  /home/arden/Projects/game-boy-emulator/src/cpu.h \
-  /home/arden/Projects/game-boy-emulator/src/gameboy.h \
-  /home/arden/Projects/game-boy-emulator/src/interrupt.h \
-  /home/arden/Projects/game-boy-emulator/src/timer.h \
+CMakeFiles/gb-emulator.dir/src/desktop_events.c.o: /home/arden/Projects/game-boy-emulator/src/desktop_events.c \
+  /home/arden/Projects/game-boy-emulator/src/desktop_events.h \
+  /usr/include/SDL2/SDL.h \
+  /usr/include/SDL2/SDL_assert.h \
+  /usr/include/SDL2/SDL_atomic.h \
+  /usr/include/SDL2/SDL_audio.h \
+  /usr/include/SDL2/SDL_blendmode.h \
+  /usr/include/SDL2/SDL_clipboard.h \
+  /usr/include/SDL2/SDL_config.h \
+  /usr/include/SDL2/SDL_config_unix.h \
+  /usr/include/SDL2/SDL_cpuinfo.h \
+  /usr/include/SDL2/SDL_endian.h \
+  /usr/include/SDL2/SDL_error.h \
+  /usr/include/SDL2/SDL_events.h \
+  /usr/include/SDL2/SDL_filesystem.h \
+  /usr/include/SDL2/SDL_gamecontroller.h \
+  /usr/include/SDL2/SDL_gesture.h \
+  /usr/include/SDL2/SDL_guid.h \
+  /usr/include/SDL2/SDL_haptic.h \
+  /usr/include/SDL2/SDL_hidapi.h \
+  /usr/include/SDL2/SDL_hints.h \
+  /usr/include/SDL2/SDL_joystick.h \
+  /usr/include/SDL2/SDL_keyboard.h \
+  /usr/include/SDL2/SDL_keycode.h \
+  /usr/include/SDL2/SDL_loadso.h \
+  /usr/include/SDL2/SDL_locale.h \
+  /usr/include/SDL2/SDL_log.h \
+  /usr/include/SDL2/SDL_main.h \
+  /usr/include/SDL2/SDL_messagebox.h \
+  /usr/include/SDL2/SDL_metal.h \
+  /usr/include/SDL2/SDL_misc.h \
+  /usr/include/SDL2/SDL_mouse.h \
+  /usr/include/SDL2/SDL_mutex.h \
+  /usr/include/SDL2/SDL_pixels.h \
+  /usr/include/SDL2/SDL_platform.h \
+  /usr/include/SDL2/SDL_power.h \
+  /usr/include/SDL2/SDL_quit.h \
+  /usr/include/SDL2/SDL_rect.h \
+  /usr/include/SDL2/SDL_render.h \
+  /usr/include/SDL2/SDL_rwops.h \
+  /usr/include/SDL2/SDL_scancode.h \
+  /usr/include/SDL2/SDL_sensor.h \
+  /usr/include/SDL2/SDL_shape.h \
+  /usr/include/SDL2/SDL_stdinc.h \
+  /usr/include/SDL2/SDL_surface.h \
+  /usr/include/SDL2/SDL_system.h \
+  /usr/include/SDL2/SDL_thread.h \
+  /usr/include/SDL2/SDL_timer.h \
+  /usr/include/SDL2/SDL_touch.h \
+  /usr/include/SDL2/SDL_version.h \
+  /usr/include/SDL2/SDL_video.h \
+  /usr/include/SDL2/begin_code.h \
+  /usr/include/SDL2/close_code.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -163,8 +210,23 @@ CMakeFiles/gb-emulator.dir/src/gameboy.c.o: /home/arden/Projects/game-boy-emulat
   /usr/include/bits/endianness.h \
   /usr/include/bits/floatn-common.h \
   /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/iscanonical.h \
   /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
   /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthread_stack_min.h \
   /usr/include/bits/pthreadtypes-arch.h \
   /usr/include/bits/pthreadtypes.h \
   /usr/include/bits/select.h \
@@ -183,11 +245,14 @@ CMakeFiles/gb-emulator.dir/src/gameboy.c.o: /home/arden/Projects/game-boy-emulat
   /usr/include/bits/types/__FILE.h \
   /usr/include/bits/types/__fpos64_t.h \
   /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
   /usr/include/bits/types/__mbstate_t.h \
   /usr/include/bits/types/__sigset_t.h \
   /usr/include/bits/types/clock_t.h \
   /usr/include/bits/types/clockid_t.h \
   /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
   /usr/include/bits/types/once_flag.h \
   /usr/include/bits/types/sigset_t.h \
   /usr/include/bits/types/struct_FILE.h \
@@ -195,28 +260,662 @@ CMakeFiles/gb-emulator.dir/src/gameboy.c.o: /home/arden/Projects/game-boy-emulat
   /usr/include/bits/types/struct_timeval.h \
   /usr/include/bits/types/time_t.h \
   /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
   /usr/include/bits/typesizes.h \
   /usr/include/bits/uintn-identity.h \
   /usr/include/bits/waitflags.h \
   /usr/include/bits/waitstatus.h \
   /usr/include/bits/wchar.h \
   /usr/include/bits/wordsize.h \
+  /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
   /usr/include/gnu/stubs-64.h \
   /usr/include/gnu/stubs.h \
+  /usr/include/inttypes.h \
+  /usr/include/limits.h \
+  /usr/include/linux/limits.h \
+  /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
   /usr/include/sys/cdefs.h \
   /usr/include/sys/select.h \
   /usr/include/sys/types.h \
+  /usr/include/wchar.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/adxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxavx512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxbf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxcomplexintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxmovrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtf32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtileintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2convertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2copyintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2mediaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2minmaxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2satcvtintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512cdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512dqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmavlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlbwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vldqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnnivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxneconvertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cldemoteintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clflushoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clwbintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clzerointrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cmpccxaddintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/enqcmdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/f16cintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fxsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/gfniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/hresetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/ia32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/immintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/keylockerintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lwpintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lzcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movdirintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pconfigintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pkuintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/popcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/raointintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rdseedintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rtmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/serializeintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sgxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sha512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/shaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm3intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm4intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/smmintrin.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tbmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tsxldtrkintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/uintrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/usermsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vaesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vpclmulqdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/waitpkgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wbnoinvdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/x86gprintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavecintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h
+
+CMakeFiles/gb-emulator.dir/src/desktop_window.c.o: /home/arden/Projects/game-boy-emulator/src/desktop_window.c \
+  /home/arden/Projects/game-boy-emulator/src/desktop_window.h \
+  /usr/include/SDL2/SDL.h \
+  /usr/include/SDL2/SDL_assert.h \
+  /usr/include/SDL2/SDL_atomic.h \
+  /usr/include/SDL2/SDL_audio.h \
+  /usr/include/SDL2/SDL_blendmode.h \
+  /usr/include/SDL2/SDL_clipboard.h \
+  /usr/include/SDL2/SDL_config.h \
+  /usr/include/SDL2/SDL_config_unix.h \
+  /usr/include/SDL2/SDL_cpuinfo.h \
+  /usr/include/SDL2/SDL_endian.h \
+  /usr/include/SDL2/SDL_error.h \
+  /usr/include/SDL2/SDL_events.h \
+  /usr/include/SDL2/SDL_filesystem.h \
+  /usr/include/SDL2/SDL_gamecontroller.h \
+  /usr/include/SDL2/SDL_gesture.h \
+  /usr/include/SDL2/SDL_guid.h \
+  /usr/include/SDL2/SDL_haptic.h \
+  /usr/include/SDL2/SDL_hidapi.h \
+  /usr/include/SDL2/SDL_hints.h \
+  /usr/include/SDL2/SDL_joystick.h \
+  /usr/include/SDL2/SDL_keyboard.h \
+  /usr/include/SDL2/SDL_keycode.h \
+  /usr/include/SDL2/SDL_loadso.h \
+  /usr/include/SDL2/SDL_locale.h \
+  /usr/include/SDL2/SDL_log.h \
+  /usr/include/SDL2/SDL_main.h \
+  /usr/include/SDL2/SDL_messagebox.h \
+  /usr/include/SDL2/SDL_metal.h \
+  /usr/include/SDL2/SDL_misc.h \
+  /usr/include/SDL2/SDL_mouse.h \
+  /usr/include/SDL2/SDL_mutex.h \
+  /usr/include/SDL2/SDL_pixels.h \
+  /usr/include/SDL2/SDL_platform.h \
+  /usr/include/SDL2/SDL_power.h \
+  /usr/include/SDL2/SDL_quit.h \
+  /usr/include/SDL2/SDL_rect.h \
+  /usr/include/SDL2/SDL_render.h \
+  /usr/include/SDL2/SDL_rwops.h \
+  /usr/include/SDL2/SDL_scancode.h \
+  /usr/include/SDL2/SDL_sensor.h \
+  /usr/include/SDL2/SDL_shape.h \
+  /usr/include/SDL2/SDL_stdinc.h \
+  /usr/include/SDL2/SDL_surface.h \
+  /usr/include/SDL2/SDL_system.h \
+  /usr/include/SDL2/SDL_thread.h \
+  /usr/include/SDL2/SDL_timer.h \
+  /usr/include/SDL2/SDL_touch.h \
+  /usr/include/SDL2/SDL_version.h \
+  /usr/include/SDL2/SDL_video.h \
+  /usr/include/SDL2/begin_code.h \
+  /usr/include/SDL2/close_code.h \
+  /usr/include/alloca.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/iscanonical.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthread_stack_min.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
+  /usr/include/bits/types/once_flag.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/inttypes.h \
+  /usr/include/limits.h \
+  /usr/include/linux/limits.h \
+  /usr/include/math.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/types.h \
+  /usr/include/wchar.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/adxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxavx512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxbf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxcomplexintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxmovrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtf32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtileintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2convertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2copyintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2mediaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2minmaxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2satcvtintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512cdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512dqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmavlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlbwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vldqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnnivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxneconvertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cldemoteintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clflushoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clwbintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clzerointrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cmpccxaddintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/enqcmdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/f16cintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fxsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/gfniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/hresetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/ia32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/immintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/keylockerintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lwpintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lzcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movdirintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pconfigintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pkuintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/popcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/raointintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rdseedintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rtmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/serializeintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sgxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sha512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/shaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm3intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm4intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/smmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tbmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tsxldtrkintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/uintrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/usermsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vaesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vpclmulqdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/waitpkgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wbnoinvdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/x86gprintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavecintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h
+
+CMakeFiles/gb-emulator.dir/src/gameboy.c.o: /home/arden/Projects/game-boy-emulator/src/gameboy.c \
+  /home/arden/Projects/game-boy-emulator/src/bus.h \
+  /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/desktop_events.h \
+  /home/arden/Projects/game-boy-emulator/src/desktop_window.h \
+  /home/arden/Projects/game-boy-emulator/src/gameboy.h \
+  /home/arden/Projects/game-boy-emulator/src/interrupt.h \
+  /home/arden/Projects/game-boy-emulator/src/timer.h \
+  /usr/include/SDL2/SDL.h \
+  /usr/include/SDL2/SDL_assert.h \
+  /usr/include/SDL2/SDL_atomic.h \
+  /usr/include/SDL2/SDL_audio.h \
+  /usr/include/SDL2/SDL_blendmode.h \
+  /usr/include/SDL2/SDL_clipboard.h \
+  /usr/include/SDL2/SDL_config.h \
+  /usr/include/SDL2/SDL_config_unix.h \
+  /usr/include/SDL2/SDL_cpuinfo.h \
+  /usr/include/SDL2/SDL_endian.h \
+  /usr/include/SDL2/SDL_error.h \
+  /usr/include/SDL2/SDL_events.h \
+  /usr/include/SDL2/SDL_filesystem.h \
+  /usr/include/SDL2/SDL_gamecontroller.h \
+  /usr/include/SDL2/SDL_gesture.h \
+  /usr/include/SDL2/SDL_guid.h \
+  /usr/include/SDL2/SDL_haptic.h \
+  /usr/include/SDL2/SDL_hidapi.h \
+  /usr/include/SDL2/SDL_hints.h \
+  /usr/include/SDL2/SDL_joystick.h \
+  /usr/include/SDL2/SDL_keyboard.h \
+  /usr/include/SDL2/SDL_keycode.h \
+  /usr/include/SDL2/SDL_loadso.h \
+  /usr/include/SDL2/SDL_locale.h \
+  /usr/include/SDL2/SDL_log.h \
+  /usr/include/SDL2/SDL_main.h \
+  /usr/include/SDL2/SDL_messagebox.h \
+  /usr/include/SDL2/SDL_metal.h \
+  /usr/include/SDL2/SDL_misc.h \
+  /usr/include/SDL2/SDL_mouse.h \
+  /usr/include/SDL2/SDL_mutex.h \
+  /usr/include/SDL2/SDL_pixels.h \
+  /usr/include/SDL2/SDL_platform.h \
+  /usr/include/SDL2/SDL_power.h \
+  /usr/include/SDL2/SDL_quit.h \
+  /usr/include/SDL2/SDL_rect.h \
+  /usr/include/SDL2/SDL_render.h \
+  /usr/include/SDL2/SDL_rwops.h \
+  /usr/include/SDL2/SDL_scancode.h \
+  /usr/include/SDL2/SDL_sensor.h \
+  /usr/include/SDL2/SDL_shape.h \
+  /usr/include/SDL2/SDL_stdinc.h \
+  /usr/include/SDL2/SDL_surface.h \
+  /usr/include/SDL2/SDL_system.h \
+  /usr/include/SDL2/SDL_thread.h \
+  /usr/include/SDL2/SDL_timer.h \
+  /usr/include/SDL2/SDL_touch.h \
+  /usr/include/SDL2/SDL_version.h \
+  /usr/include/SDL2/SDL_video.h \
+  /usr/include/SDL2/begin_code.h \
+  /usr/include/SDL2/close_code.h \
+  /usr/include/alloca.h \
+  /usr/include/bits/atomic_wide_counter.h \
+  /usr/include/bits/byteswap.h \
+  /usr/include/bits/endian.h \
+  /usr/include/bits/endianness.h \
+  /usr/include/bits/floatn-common.h \
+  /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/iscanonical.h \
+  /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
+  /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthread_stack_min.h \
+  /usr/include/bits/pthreadtypes-arch.h \
+  /usr/include/bits/pthreadtypes.h \
+  /usr/include/bits/select.h \
+  /usr/include/bits/stdint-intn.h \
+  /usr/include/bits/stdint-least.h \
+  /usr/include/bits/stdint-uintn.h \
+  /usr/include/bits/stdio_lim.h \
+  /usr/include/bits/stdlib-float.h \
+  /usr/include/bits/struct_mutex.h \
+  /usr/include/bits/struct_rwlock.h \
+  /usr/include/bits/thread-shared-types.h \
+  /usr/include/bits/time64.h \
+  /usr/include/bits/timesize.h \
+  /usr/include/bits/types.h \
+  /usr/include/bits/types/FILE.h \
+  /usr/include/bits/types/__FILE.h \
+  /usr/include/bits/types/__fpos64_t.h \
+  /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
+  /usr/include/bits/types/__mbstate_t.h \
+  /usr/include/bits/types/__sigset_t.h \
+  /usr/include/bits/types/clock_t.h \
+  /usr/include/bits/types/clockid_t.h \
+  /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
+  /usr/include/bits/types/once_flag.h \
+  /usr/include/bits/types/sigset_t.h \
+  /usr/include/bits/types/struct_FILE.h \
+  /usr/include/bits/types/struct_timespec.h \
+  /usr/include/bits/types/struct_timeval.h \
+  /usr/include/bits/types/time_t.h \
+  /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
+  /usr/include/bits/typesizes.h \
+  /usr/include/bits/uintn-identity.h \
+  /usr/include/bits/waitflags.h \
+  /usr/include/bits/waitstatus.h \
+  /usr/include/bits/wchar.h \
+  /usr/include/bits/wordsize.h \
+  /usr/include/ctype.h \
+  /usr/include/endian.h \
+  /usr/include/features-time64.h \
+  /usr/include/features.h \
+  /usr/include/gnu/stubs-64.h \
+  /usr/include/gnu/stubs.h \
+  /usr/include/inttypes.h \
+  /usr/include/limits.h \
+  /usr/include/linux/limits.h \
+  /usr/include/math.h \
+  /usr/include/stdc-predef.h \
+  /usr/include/stdint.h \
+  /usr/include/stdio.h \
+  /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
+  /usr/include/sys/cdefs.h \
+  /usr/include/sys/select.h \
+  /usr/include/sys/types.h \
+  /usr/include/wchar.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/adxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxavx512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxbf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxcomplexintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxmovrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtf32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtileintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2convertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2copyintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2mediaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2minmaxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2satcvtintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512cdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512dqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmavlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlbwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vldqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnnivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxneconvertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cldemoteintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clflushoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clwbintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clzerointrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cmpccxaddintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/enqcmdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/f16cintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fxsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/gfniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/hresetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/ia32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/immintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/keylockerintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lwpintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lzcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movdirintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pconfigintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pkuintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/popcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/raointintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rdseedintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rtmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/serializeintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sgxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sha512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/shaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm3intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm4intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/smmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tbmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tsxldtrkintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/uintrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/usermsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vaesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vpclmulqdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/waitpkgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wbnoinvdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/x86gprintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavecintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h
 
 CMakeFiles/gb-emulator.dir/src/interrupt.c.o: /home/arden/Projects/game-boy-emulator/src/interrupt.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
@@ -288,8 +987,61 @@ CMakeFiles/gb-emulator.dir/src/interrupt.c.o: /home/arden/Projects/game-boy-emul
 CMakeFiles/gb-emulator.dir/src/main.c.o: /home/arden/Projects/game-boy-emulator/src/main.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
   /home/arden/Projects/game-boy-emulator/src/cpu.h \
+  /home/arden/Projects/game-boy-emulator/src/desktop_events.h \
+  /home/arden/Projects/game-boy-emulator/src/desktop_window.h \
   /home/arden/Projects/game-boy-emulator/src/gameboy.h \
   /home/arden/Projects/game-boy-emulator/src/timer.h \
+  /usr/include/SDL2/SDL.h \
+  /usr/include/SDL2/SDL_assert.h \
+  /usr/include/SDL2/SDL_atomic.h \
+  /usr/include/SDL2/SDL_audio.h \
+  /usr/include/SDL2/SDL_blendmode.h \
+  /usr/include/SDL2/SDL_clipboard.h \
+  /usr/include/SDL2/SDL_config.h \
+  /usr/include/SDL2/SDL_config_unix.h \
+  /usr/include/SDL2/SDL_cpuinfo.h \
+  /usr/include/SDL2/SDL_endian.h \
+  /usr/include/SDL2/SDL_error.h \
+  /usr/include/SDL2/SDL_events.h \
+  /usr/include/SDL2/SDL_filesystem.h \
+  /usr/include/SDL2/SDL_gamecontroller.h \
+  /usr/include/SDL2/SDL_gesture.h \
+  /usr/include/SDL2/SDL_guid.h \
+  /usr/include/SDL2/SDL_haptic.h \
+  /usr/include/SDL2/SDL_hidapi.h \
+  /usr/include/SDL2/SDL_hints.h \
+  /usr/include/SDL2/SDL_joystick.h \
+  /usr/include/SDL2/SDL_keyboard.h \
+  /usr/include/SDL2/SDL_keycode.h \
+  /usr/include/SDL2/SDL_loadso.h \
+  /usr/include/SDL2/SDL_locale.h \
+  /usr/include/SDL2/SDL_log.h \
+  /usr/include/SDL2/SDL_main.h \
+  /usr/include/SDL2/SDL_messagebox.h \
+  /usr/include/SDL2/SDL_metal.h \
+  /usr/include/SDL2/SDL_misc.h \
+  /usr/include/SDL2/SDL_mouse.h \
+  /usr/include/SDL2/SDL_mutex.h \
+  /usr/include/SDL2/SDL_pixels.h \
+  /usr/include/SDL2/SDL_platform.h \
+  /usr/include/SDL2/SDL_power.h \
+  /usr/include/SDL2/SDL_quit.h \
+  /usr/include/SDL2/SDL_rect.h \
+  /usr/include/SDL2/SDL_render.h \
+  /usr/include/SDL2/SDL_rwops.h \
+  /usr/include/SDL2/SDL_scancode.h \
+  /usr/include/SDL2/SDL_sensor.h \
+  /usr/include/SDL2/SDL_shape.h \
+  /usr/include/SDL2/SDL_stdinc.h \
+  /usr/include/SDL2/SDL_surface.h \
+  /usr/include/SDL2/SDL_system.h \
+  /usr/include/SDL2/SDL_thread.h \
+  /usr/include/SDL2/SDL_timer.h \
+  /usr/include/SDL2/SDL_touch.h \
+  /usr/include/SDL2/SDL_version.h \
+  /usr/include/SDL2/SDL_video.h \
+  /usr/include/SDL2/begin_code.h \
+  /usr/include/SDL2/close_code.h \
   /usr/include/alloca.h \
   /usr/include/bits/atomic_wide_counter.h \
   /usr/include/bits/byteswap.h \
@@ -297,8 +1049,23 @@ CMakeFiles/gb-emulator.dir/src/main.c.o: /home/arden/Projects/game-boy-emulator/
   /usr/include/bits/endianness.h \
   /usr/include/bits/floatn-common.h \
   /usr/include/bits/floatn.h \
+  /usr/include/bits/flt-eval-method.h \
+  /usr/include/bits/fp-fast.h \
+  /usr/include/bits/fp-logb.h \
+  /usr/include/bits/iscanonical.h \
   /usr/include/bits/libc-header-start.h \
+  /usr/include/bits/libm-simd-decl-stubs.h \
+  /usr/include/bits/local_lim.h \
   /usr/include/bits/long-double.h \
+  /usr/include/bits/math-vector.h \
+  /usr/include/bits/mathcalls-helper-functions.h \
+  /usr/include/bits/mathcalls-macros.h \
+  /usr/include/bits/mathcalls-narrow.h \
+  /usr/include/bits/mathcalls.h \
+  /usr/include/bits/posix1_lim.h \
+  /usr/include/bits/posix2_lim.h \
+  /usr/include/bits/pthread_stack_min-dynamic.h \
+  /usr/include/bits/pthread_stack_min.h \
   /usr/include/bits/pthreadtypes-arch.h \
   /usr/include/bits/pthreadtypes.h \
   /usr/include/bits/select.h \
@@ -317,11 +1084,14 @@ CMakeFiles/gb-emulator.dir/src/main.c.o: /home/arden/Projects/game-boy-emulator/
   /usr/include/bits/types/__FILE.h \
   /usr/include/bits/types/__fpos64_t.h \
   /usr/include/bits/types/__fpos_t.h \
+  /usr/include/bits/types/__locale_t.h \
   /usr/include/bits/types/__mbstate_t.h \
   /usr/include/bits/types/__sigset_t.h \
   /usr/include/bits/types/clock_t.h \
   /usr/include/bits/types/clockid_t.h \
   /usr/include/bits/types/cookie_io_functions_t.h \
+  /usr/include/bits/types/locale_t.h \
+  /usr/include/bits/types/mbstate_t.h \
   /usr/include/bits/types/once_flag.h \
   /usr/include/bits/types/sigset_t.h \
   /usr/include/bits/types/struct_FILE.h \
@@ -329,28 +1099,149 @@ CMakeFiles/gb-emulator.dir/src/main.c.o: /home/arden/Projects/game-boy-emulator/
   /usr/include/bits/types/struct_timeval.h \
   /usr/include/bits/types/time_t.h \
   /usr/include/bits/types/timer_t.h \
+  /usr/include/bits/types/wint_t.h \
   /usr/include/bits/typesizes.h \
   /usr/include/bits/uintn-identity.h \
   /usr/include/bits/waitflags.h \
   /usr/include/bits/waitstatus.h \
   /usr/include/bits/wchar.h \
   /usr/include/bits/wordsize.h \
+  /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
   /usr/include/gnu/stubs-64.h \
   /usr/include/gnu/stubs.h \
+  /usr/include/inttypes.h \
+  /usr/include/limits.h \
+  /usr/include/linux/limits.h \
+  /usr/include/math.h \
   /usr/include/stdc-predef.h \
   /usr/include/stdint.h \
   /usr/include/stdio.h \
   /usr/include/stdlib.h \
+  /usr/include/string.h \
+  /usr/include/strings.h \
   /usr/include/sys/cdefs.h \
   /usr/include/sys/select.h \
   /usr/include/sys/types.h \
+  /usr/include/wchar.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/adxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxavx512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxbf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxcomplexintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxmovrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtf32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtileintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2convertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2copyintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2mediaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2minmaxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2satcvtintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512cdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512dqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmavlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlbwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vldqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnnivlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqvlintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxifmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxneconvertintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint16intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint8intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmi2intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cldemoteintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clflushoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clwbintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clzerointrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cmpccxaddintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/enqcmdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/f16cintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fmaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fxsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/gfniintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/hresetintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/ia32intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/immintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/keylockerintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lwpintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lzcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movdirintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movrsintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pconfigintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pkuintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/popcntintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchiintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchwintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/raointintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rdseedintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rtmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/serializeintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sgxintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sha512intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/shaintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm3intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm4intrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/smmintrin.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h \
-  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tbmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tsxldtrkintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/uintrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/usermsrintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vaesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vpclmulqdqintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/waitpkgintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wbnoinvdintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/x86gprintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavecintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveoptintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavesintrin.h \
+  /usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h
 
 CMakeFiles/gb-emulator.dir/src/ops/alu.c.o: /home/arden/Projects/game-boy-emulator/src/ops/alu.c \
   /home/arden/Projects/game-boy-emulator/src/bus.h \
@@ -889,10 +1780,13 @@ gb-emulator: /usr/lib/Scrt1.o \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so \
   /usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so \
   /usr/lib/ld-linux-x86-64.so.2 \
+  /usr/lib/libSDL2-2.0.so.0.3200.72 \
   /usr/lib/libc.so.6 \
   /usr/lib/libc_nonshared.a \
   CMakeFiles/gb-emulator.dir/src/bus.c.o \
   CMakeFiles/gb-emulator.dir/src/cpu.c.o \
+  CMakeFiles/gb-emulator.dir/src/desktop_events.c.o \
+  CMakeFiles/gb-emulator.dir/src/desktop_window.c.o \
   CMakeFiles/gb-emulator.dir/src/gameboy.c.o \
   CMakeFiles/gb-emulator.dir/src/interrupt.c.o \
   CMakeFiles/gb-emulator.dir/src/main.c.o \
@@ -906,238 +1800,624 @@ gb-emulator: /usr/lib/Scrt1.o \
   CMakeFiles/gb-emulator.dir/src/timer.c.o
 
 
-CMakeFiles/gb-emulator.dir/src/ops/ld.c.o:
-
-CMakeFiles/gb-emulator.dir/src/ops/bit.c.o:
-
-CMakeFiles/gb-emulator.dir/src/main.c.o:
-
-/usr/lib/libc.so.6:
-
-/usr/lib/ld-linux-x86-64.so.2:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
-
-/usr/lib/libgcc_s.so.1:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
-
-/usr/lib/crtn.o:
-
-/usr/lib/crti.o:
-
-/usr/lib/Scrt1.o:
-
-/home/arden/Projects/game-boy-emulator/src/timer.c:
-
-/home/arden/Projects/game-boy-emulator/src/ops/pfx.c:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so:
-
-/home/arden/Projects/game-boy-emulator/src/ops/ld.c:
-
-/home/arden/Projects/game-boy-emulator/src/ops/itrpt.c:
-
-/home/arden/Projects/game-boy-emulator/src/gameboy.c:
-
-/home/arden/Projects/game-boy-emulator/src/ops/pfx.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/misc.h:
-
-/usr/lib/libc.so:
-
-/home/arden/Projects/game-boy-emulator/src/interrupt.h:
-
-/home/arden/Projects/game-boy-emulator/src/cpu.c:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h:
-
-CMakeFiles/gb-emulator.dir/src/bus.c.o:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h:
-
-/usr/include/sys/types.h:
-
-/usr/include/sys/select.h:
-
-/usr/include/sys/cdefs.h:
-
-/usr/include/strings.h:
-
-/usr/include/bits/types/FILE.h:
-
-CMakeFiles/gb-emulator.dir/src/cpu.c.o:
-
-/usr/include/string.h:
-
-/usr/include/bits/time64.h:
-
-/usr/include/bits/byteswap.h:
-
-/usr/include/bits/thread-shared-types.h:
-
-/usr/include/bits/wchar.h:
-
 CMakeFiles/gb-emulator.dir/src/timer.c.o:
 
-/usr/include/bits/stdint-least.h:
-
-/home/arden/Projects/game-boy-emulator/src/cpu.h:
-
-/usr/include/alloca.h:
-
-/usr/include/bits/types/__fpos64_t.h:
-
-/usr/include/bits/select.h:
-
 CMakeFiles/gb-emulator.dir/src/ops/pfx.c.o:
+
+CMakeFiles/gb-emulator.dir/src/ops/ld.c.o:
+
+CMakeFiles/gb-emulator.dir/src/ops/alu.c.o:
+
+CMakeFiles/gb-emulator.dir/src/main.c.o:
 
 CMakeFiles/gb-emulator.dir/src/interrupt.c.o:
 
 CMakeFiles/gb-emulator.dir/src/gameboy.c.o:
 
+CMakeFiles/gb-emulator.dir/src/bus.c.o:
+
+/usr/lib/libc.so.6:
+
+/usr/lib/ld-linux-x86-64.so.2:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s_asneeded.so:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc.a:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic_asneeded.so:
+
+/home/arden/Projects/game-boy-emulator/src/ops/misc.c:
+
+/home/arden/Projects/game-boy-emulator/src/ops/itrpt.c:
+
+/home/arden/Projects/game-boy-emulator/src/ops/bit.c:
+
+/home/arden/Projects/game-boy-emulator/src/main.c:
+
+/home/arden/Projects/game-boy-emulator/src/interrupt.c:
+
+/home/arden/Projects/game-boy-emulator/src/gameboy.h:
+
+CMakeFiles/gb-emulator.dir/src/ops/bit.c.o:
+
+/home/arden/Projects/game-boy-emulator/src/desktop_window.h:
+
+/home/arden/Projects/game-boy-emulator/src/desktop_window.c:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveoptintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsaveintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavecintrin.h:
+
+/usr/lib/crti.o:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xmmintrin.h:
+
+/usr/include/SDL2/SDL_touch.h:
+
+/usr/include/bits/types/locale_t.h:
+
+/usr/include/SDL2/SDL_thread.h:
+
+/usr/include/SDL2/SDL_system.h:
+
+/usr/include/SDL2/SDL_haptic.h:
+
+/usr/include/SDL2/SDL_pixels.h:
+
+/home/arden/Projects/game-boy-emulator/src/interrupt.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp8intrin.h:
+
+/usr/include/SDL2/SDL_rect.h:
+
+/usr/include/SDL2/SDL_locale.h:
+
+CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchiintrin.h:
+
+/usr/include/SDL2/SDL_gamecontroller.h:
+
+/usr/include/bits/atomic_wide_counter.h:
+
+/usr/include/SDL2/SDL_error.h:
+
+/usr/include/SDL2/SDL_main.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16intrin.h:
+
+/usr/include/bits/typesizes.h:
+
+/usr/include/SDL2/SDL_config_unix.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2satcvtintrin.h:
+
+/usr/lib/Scrt1.o:
+
+/usr/include/SDL2/SDL_clipboard.h:
+
+/usr/include/SDL2/SDL_quit.h:
+
+/usr/include/SDL2/SDL_shape.h:
+
+/usr/include/SDL2/SDL_rwops.h:
+
+/home/arden/Projects/game-boy-emulator/src/timer.c:
+
+/usr/include/stdlib.h:
+
+/usr/include/SDL2/SDL_config.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/enqcmdintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/pfx.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/uintrintrin.h:
+
+/usr/include/SDL2/SDL_hints.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/misc.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/ia32intrin.h:
+
+/usr/include/SDL2/SDL.h:
+
+/usr/include/SDL2/SDL_keyboard.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdint.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdbool.h:
+
+/usr/include/SDL2/SDL_log.h:
+
+/usr/include/sys/types.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtf32intrin.h:
+
+/usr/include/sys/cdefs.h:
+
+/usr/include/SDL2/SDL_loadso.h:
+
+/usr/include/strings.h:
+
+/usr/include/SDL2/SDL_messagebox.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xsavesintrin.h:
+
+/usr/include/bits/types/FILE.h:
+
+/usr/include/bits/flt-eval-method.h:
+
+/usr/include/string.h:
+
+/usr/include/bits/mathcalls-helper-functions.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxmovrsintrin.h:
+
+/usr/include/SDL2/SDL_metal.h:
+
+/usr/include/bits/stdlib-float.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lzcntintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/ctrl.c:
+
+/usr/include/SDL2/SDL_render.h:
+
+/usr/include/SDL2/SDL_keycode.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/limits.h:
+
+/usr/include/SDL2/SDL_blendmode.h:
+
+/usr/include/bits/local_lim.h:
+
+/usr/include/SDL2/SDL_video.h:
+
+/usr/include/bits/byteswap.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/prfchwintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/usermsrintrin.h:
+
+/usr/include/bits/thread-shared-types.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmi2intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmivlintrin.h:
+
+/usr/include/SDL2/SDL_surface.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cetintrin.h:
+
+/usr/lib/libc.so:
+
+/usr/include/bits/pthreadtypes.h:
+
+/usr/include/SDL2/SDL_scancode.h:
+
+/usr/include/bits/stdint-least.h:
+
+/usr/include/SDL2/SDL_power.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512dqintrin.h:
+
+/usr/include/alloca.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/keylockerintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2convertintrin.h:
+
+/usr/include/bits/types/__fpos64_t.h:
+
 /usr/include/features-time64.h:
 
-/usr/include/bits/stdint-intn.h:
+/usr/include/SDL2/SDL_stdinc.h:
+
+/usr/include/bits/types/sigset_t.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectintrin.h:
+
+/usr/include/SDL2/SDL_mouse.h:
 
 /home/arden/Projects/game-boy-emulator/src/ops/bit.h:
+
+/usr/include/bits/floatn.h:
 
 /usr/include/bits/struct_mutex.h:
 
 /home/arden/Projects/game-boy-emulator/src/ops/itrpt.h:
 
+/usr/include/bits/time64.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clwbintrin.h:
+
 /usr/include/gnu/stubs-64.h:
 
-/home/arden/Projects/game-boy-emulator/src/bus.c:
-
-/usr/lib/libc_nonshared.a:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rtmintrin.h:
 
 /usr/include/bits/types.h:
 
 /home/arden/Projects/game-boy-emulator/src/bus.h:
 
-/home/arden/Projects/game-boy-emulator/src/ops/alu.c:
+/usr/include/bits/pthread_stack_min-dynamic.h:
 
-/usr/include/bits/pthreadtypes.h:
+/usr/include/SDL2/SDL_timer.h:
 
-/usr/include/bits/types/once_flag.h:
+/home/arden/Projects/game-boy-emulator/src/ops/pfx.c:
 
-/home/arden/Projects/game-boy-emulator/src/ops/ld.h:
-
-/usr/include/bits/floatn.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/ctrl.h:
-
-/usr/include/bits/libc-header-start.h:
-
-/usr/include/bits/timesize.h:
-
-/usr/include/bits/endian.h:
-
-/usr/include/bits/types/__sigset_t.h:
-
-CMakeFiles/gb-emulator.dir/src/ops/alu.c.o:
-
-/usr/include/bits/waitflags.h:
-
-/usr/include/bits/endianness.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/bit.c:
-
-/usr/include/bits/types/__FILE.h:
-
-/usr/include/bits/stdlib-float.h:
-
-/home/arden/Projects/game-boy-emulator/src/gameboy.h:
-
-/usr/include/bits/types/sigset_t.h:
-
-/home/arden/Projects/game-boy-emulator/src/main.c:
-
-/usr/include/bits/floatn-common.h:
-
-/home/arden/Projects/game-boy-emulator/src/timer.h:
-
-/usr/include/bits/long-double.h:
-
-/usr/include/stdc-predef.h:
-
-/usr/include/bits/pthreadtypes-arch.h:
-
-/usr/include/bits/types/__fpos_t.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/ctrl.c:
-
-/usr/include/bits/wordsize.h:
-
-/home/arden/Projects/game-boy-emulator/src/ops/alu.h:
-
-/usr/include/bits/types/__locale_t.h:
-
-/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h:
-
-/usr/include/bits/types/__mbstate_t.h:
-
-/home/arden/Projects/game-boy-emulator/src/interrupt.c:
-
-/usr/include/bits/types/clock_t.h:
-
-/usr/include/bits/atomic_wide_counter.h:
+/usr/include/bits/stdint-intn.h:
 
 /usr/include/bits/types/clockid_t.h:
 
-/usr/include/bits/uintn-identity.h:
+/usr/include/sys/select.h:
 
-/usr/include/bits/typesizes.h:
+/usr/include/bits/types/once_flag.h:
 
-/usr/include/bits/types/locale_t.h:
+/home/arden/Projects/game-boy-emulator/src/desktop_events.c:
+
+/usr/include/bits/libc-header-start.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tsxldtrkintrin.h:
+
+/usr/include/bits/timesize.h:
+
+/usr/include/SDL2/SDL_atomic.h:
+
+/usr/include/bits/wchar.h:
+
+/usr/include/bits/waitstatus.h:
+
+/usr/include/bits/endian.h:
+
+/usr/include/SDL2/SDL_platform.h:
+
+/usr/include/SDL2/SDL_filesystem.h:
+
+/usr/include/bits/types/__sigset_t.h:
+
+/usr/include/SDL2/SDL_mutex.h:
+
+/usr/include/bits/waitflags.h:
+
+/usr/include/SDL2/SDL_gesture.h:
+
+/usr/include/ctype.h:
+
+/usr/include/bits/endianness.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mm_malloc.h:
+
+/usr/include/SDL2/SDL_joystick.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cmpccxaddintrin.h:
+
+CMakeFiles/gb-emulator.dir/src/ops/misc.c.o:
+
+/usr/include/SDL2/SDL_guid.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sha512intrin.h:
+
+/usr/include/SDL2/SDL_endian.h:
+
+/usr/include/bits/types/time_t.h:
+
+/usr/include/bits/long-double.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/immintrin.h:
+
+/usr/include/stdc-predef.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/xtestintrin.h:
+
+/usr/include/bits/pthreadtypes-arch.h:
+
+/usr/include/gnu/stubs.h:
+
+/usr/include/bits/types/__fpos_t.h:
+
+/usr/include/bits/types/clock_t.h:
+
+/usr/include/bits/mathcalls.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/alu.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/cldemoteintrin.h:
+
+/usr/include/bits/types/__locale_t.h:
+
+/usr/include/bits/types/__mbstate_t.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtendS.o:
+
+/usr/include/bits/stdio_lim.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pkuintrin.h:
 
 /usr/include/bits/types/struct_FILE.h:
 
-/home/arden/Projects/game-boy-emulator/src/ops/misc.c:
+/usr/include/SDL2/SDL_hidapi.h:
 
 /usr/include/bits/types/struct_timespec.h:
-
-/usr/include/bits/stdio_lim.h:
 
 /usr/include/bits/types/struct_timeval.h:
 
 /usr/include/bits/struct_rwlock.h:
 
-/usr/include/bits/types/time_t.h:
+CMakeFiles/gb-emulator.dir/src/desktop_events.c.o:
 
-/usr/include/stdlib.h:
-
-CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o:
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stddef.h:
 
 /usr/include/bits/stdint-uintn.h:
 
 /usr/include/bits/types/cookie_io_functions_t.h:
 
+/home/arden/Projects/game-boy-emulator/src/desktop_events.h:
+
 /usr/include/endian.h:
-
-/usr/include/bits/waitstatus.h:
-
-/usr/include/features.h:
-
-/usr/include/gnu/stubs.h:
-
-CMakeFiles/gb-emulator.dir/src/ops/misc.c.o:
 
 /usr/include/stdint.h:
 
-CMakeFiles/gb-emulator.dir/src/ops/ctrl.c.o:
+/home/arden/Projects/game-boy-emulator/src/ops/alu.c:
+
+/usr/include/linux/limits.h:
 
 /usr/include/bits/types/timer_t.h:
 
+/usr/include/bits/wordsize.h:
+
 /usr/include/stdio.h:
+
+CMakeFiles/gb-emulator.dir/src/cpu.c.o:
+
+/usr/include/bits/uintn-identity.h:
+
+/usr/include/SDL2/begin_code.h:
+
+/usr/include/SDL2/SDL_version.h:
+
+/usr/include/SDL2/close_code.h:
+
+/usr/include/bits/fp-fast.h:
+
+/usr/include/bits/fp-logb.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bwintrin.h:
+
+/usr/include/bits/iscanonical.h:
+
+/usr/include/bits/libm-simd-decl-stubs.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/float.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fmaintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libatomic.so:
+
+/home/arden/Projects/game-boy-emulator/src/ops/ctrl.h:
+
+/usr/include/bits/mathcalls-macros.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mmintrin.h:
+
+/usr/include/bits/posix2_lim.h:
+
+CMakeFiles/gb-emulator.dir/src/ops/itrpt.c.o:
+
+/usr/include/bits/pthread_stack_min.h:
+
+/usr/include/bits/types/mbstate_t.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxint8intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/syslimits.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/emmintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/timer.h:
+
+/usr/include/bits/types/wint_t.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/x86gprintrin.h:
+
+/usr/include/inttypes.h:
+
+/usr/include/limits.h:
+
+/usr/include/math.h:
+
+/usr/include/bits/floatn-common.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/adxintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/gameboy.c:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wbnoinvdintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxavx512intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxcomplexintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxtileintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2bf16intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2copyintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/smmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2mediaintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx10_2minmaxintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/cpu.c:
+
+/usr/include/bits/mathcalls-narrow.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx2intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqvlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bf16vlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmaintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bitalgvlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tbmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512cdintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512fp16vlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512ifmavlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/raointintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmi2vlintrin.h:
+
+/usr/lib/crtn.o:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vldqintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitintrin.h:
+
+/usr/lib/libgcc_s.so.1:
+
+/usr/include/SDL2/SDL_audio.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vbmiintrin.h:
+
+/usr/include/SDL2/SDL_assert.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/popcntintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlbwintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pmmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vlintrin.h:
+
+/usr/include/features.h:
+
+/usr/include/bits/types/__FILE.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnniintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/cpu.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vnnivlintrin.h:
+
+/usr/include/bits/posix1_lim.h:
+
+/usr/include/wchar.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clflushoptintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/wmmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vp2intersectvlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512vpopcntdqintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxifmaintrin.h:
+
+CMakeFiles/gb-emulator.dir/src/desktop_window.c.o:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxneconvertintrin.h:
+
+/usr/lib/libSDL2-2.0.so.0.3200.72:
+
+/usr/include/SDL2/SDL_sensor.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint16intrin.h:
+
+/usr/include/SDL2/SDL_events.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/waitpkgintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/crtbeginS.o:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniint8intrin.h:
+
+/usr/include/bits/select.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/fxsrintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/bus.c:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avxvnniintrin.h:
+
+/usr/include/bits/math-vector.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/bmiintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/clzerointrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxbf16intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/f16cintrin.h:
+
+/usr/include/SDL2/SDL_misc.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/gfniintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/hresetintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/lwpintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movdirintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/amxfp16intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/movrsintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/libgcc_s.so:
+
+/usr/include/SDL2/SDL_cpuinfo.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/mwaitxintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/pconfigintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/rdseedintrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/ld.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/serializeintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sgxintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/shaintrin.h:
+
+/usr/lib/libc_nonshared.a:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm3intrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/sm4intrin.h:
+
+/home/arden/Projects/game-boy-emulator/src/ops/ld.c:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/tmmintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/avx512bmmvlintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vaesintrin.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/stdarg.h:
+
+/usr/lib/gcc/x86_64-pc-linux-gnu/16/include/vpclmulqdqintrin.h:
